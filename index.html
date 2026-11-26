@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="Eltsyn — Java Backend. Мои проекты, включая Larpathon, интересы и ссылки на GitHub, Telegram и TikTok.">
+  <meta property="og:title" content="Eltsyn — личная страница">
+  <meta property="og:description" content="Java Backend · Физика · Олимпиадное программирование · 3D-моделирование">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <title>Eltsyn — личная страница</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="screen.js"></script>
+  <script defer src="navigation.js"></script>
+  <script defer src="interests.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#profile">К содержанию</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+      <symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M20.9 3.8 17.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.8-2.4 2.4c-.3.3-.5.5-.9.5l.4-5.2 9.4-8.5c.4-.4-.1-.6-.6-.3L5 13.4l-5-1.6c-.9-.3-.9-1 .2-1.4L19.5 3c.9-.3 1.6.1 1.4.8Z"/></symbol>
+      <symbol id="chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h14A2.5 2.5 0 0 1 21.5 6v9a2.5 2.5 0 0 1-2.5 2.5h-8L5 21v-3.5A2.5 2.5 0 0 1 2.5 15V6A2.5 2.5 0 0 1 5 3.5Z"/><path d="M7.5 8.5h9m-9 4h5"/></g></symbol>
+      <symbol id="tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M14 2h3.3c.4 2.4 1.8 4.1 4.4 4.5v3.4A8.3 8.3 0 0 1 17.3 8.4v7.5a6.6 6.6 0 1 1-6.6-6.6h.9v3.5a3.1 3.1 0 1 0 2.4 3.1Z"/></symbol>
+    </defs>
+  </svg>
+  <header class="masthead wrap">
+    <a class="identity" href="#top" aria-label="Eltsyn, в начало"><img src="assets/mark.svg" width="28" height="28" alt=""><span>eltsyn<span class="file-ext">.exe</span></span></a>
+    <nav class="section-switch" aria-label="По странице">
+      <a href="#profile">Профиль</a>
+      <a href="#interests">Интересы</a>
+      <a href="#projects">Проекты</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" id="profile" aria-labelledby="name">
+      <div class="intro">
+        <p class="path"><span aria-hidden="true">~/</span> Java Backend</p>
+        <h1 id="name">Eltsyn<span class="cursor" aria-hidden="true"></span></h1>
+        <p class="details">16 лет <span aria-hidden="true">/</span> Санкт-Петербург</p>
+        <div class="socials" aria-label="Мои соцсети">
+          <a class="social primary" href="https://t.me/eltsynjr"><svg aria-hidden="true"><use href="#telegram"/></svg>Telegram Channel</a>
+          <a class="social secondary" href="https://www.tiktok.com/@eltsyn.exe"><svg aria-hidden="true"><use href="#tiktok"/></svg>TikTok</a>
+          <a class="social contact" href="https://t.me/eltsynn"><svg aria-hidden="true"><use href="#chat"/></svg><span>Связаться со мной<span class="handle" aria-hidden="true">@eltsynn</span></span></a>
+          <a class="social secondary" href="https://github.com/eltsyn"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+        </div>
+      </div>
+      <figure class="studio">
+        <div class="drawing-field" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="computer">
+          <div class="cabinet">
+            <div class="bezel"><div class="glass">
+              <div class="picture">
+                <img src="assets/screen.webp" width="720" height="720" alt="Стэн в шапке с красным помпоном сосредоточенно смотрит в старый монитор." fetchpriority="high">
+                <canvas class="raster" width="48" height="48" aria-hidden="true"></canvas>
+              </div>
+            </div></div>
+            <div class="controls">
+              <span class="hardware-label" aria-hidden="true">ELTSYN</span>
+              <span class="vents" aria-hidden="true"></span>
+              <button class="crt" type="button" aria-label="Эффект ЭЛТ" aria-pressed="true" title="Включить или выключить эффект старого экрана" hidden>CRT <span class="led"></span></button>
+            </div>
+          </div>
+          <div class="neck" aria-hidden="true"></div><div class="stand" aria-hidden="true"></div>
+        </div>
+      </figure>
+    </section>
+    <section class="interests" id="interests" aria-labelledby="interests-heading">
+      <h2 id="interests-heading">Интересы</h2>
+      <div class="subjects">
+        <article>
+          <h3>Физика</h3>
+          <button class="scene" id="pendulum" type="button" aria-label="Качнуть маятник" disabled>
+            <img class="diagram" src="assets/pendulum.svg" alt="" width="152" height="66">
+            <canvas aria-hidden="true"></canvas><span class="scene-action">Качнуть</span>
+          </button>
+        </article>
+        <article>
+          <h3>Олимпиадное программирование</h3>
+          <button class="scene" id="graph" type="button" aria-label="Найти кратчайший путь. Нажми на вершину, чтобы выбрать цель" disabled>
+            <img class="diagram" src="assets/graph.svg" alt="" width="152" height="66">
+            <canvas aria-hidden="true"></canvas><span class="scene-action">Новый путь</span>
+          </button>
+        </article>
+        <article>
+          <h3>3D-моделирование</h3>
+          <button class="scene" id="mesh" type="button" aria-label="Повернуть 3D-узел. Веди пальцем, мышью или используй стрелки" disabled>
+            <img class="diagram" src="assets/mesh.svg" alt="" width="152" height="66">
+            <canvas aria-hidden="true"></canvas><span class="scene-action">Повернуть</span>
+          </button>
+        </article>
+      </div>
+    </section>
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Проекты</h2>
+      <article class="project-entry" aria-labelledby="larpathon-heading">
+        <div class="project-brand">
+          <svg class="project-mark" viewBox="5 0 108 78" fill="none" aria-hidden="true">
+            <g transform="translate(57 39) rotate(-18)" stroke="#9b866e" stroke-width="1.2">
+              <circle r="33"/><ellipse rx="17" ry="33"/><path d="M0-33v66M-33 0h66M-29-15q29 9 58 0M-29 15q29-9 58 0"/>
+            </g>
+            <path d="M17 57C-3 63 22 42 49 31S114 12 106 22c-6 8-29 21-53 28S10 61 17 53" stroke="#f3aa66" stroke-width="1.7"/>
+            <circle cx="49" cy="31" r="3" fill="#f3aa66"/><circle cx="90" cy="33" r="3" fill="#f3aa66"/>
+          </svg>
+          <div>
+            <h3 id="larpathon-heading">Larpathon</h3>
+            <p>Моя платформа для участников хакатонов.</p>
+          </div>
+        </div>
+        <ul class="project-features">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6.5q7 4 14 0"/></svg>
+            <span>Хакатоны со всего мира в одном приложении</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M2.5 20v-2a6.5 6.5 0 0 1 13 0v2M15.5 5.5a3 3 0 0 1 0 5.9M18 14a5 5 0 0 1 3.5 4.8V20"/></svg>
+            <span>Найди команду, которой нужны твои навыки</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M2.5 20v-2a6.5 6.5 0 0 1 13 0v2M18 6v8m-4-4h8"/></svg>
+            <span>Собери свою команду из разработчиков и дизайнеров</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="footer-name" href="#top" aria-label="Eltsyn, в начало">© Eltsyn</a>
+    <nav class="footer-sections" aria-label="Разделы сайта">
+      <a href="#profile">Профиль</a><a href="#interests">Интересы</a><a href="#projects">Проекты</a>
+    </nav>
+    <nav class="footer-socials" aria-label="Ссылки Eltsyn">
+      <a href="https://t.me/eltsynjr"><svg aria-hidden="true"><use href="#telegram"/></svg>Telegram Channel</a>
+      <a href="https://www.tiktok.com/@eltsyn.exe"><svg aria-hidden="true"><use href="#tiktok"/></svg>TikTok</a>
+      <a href="https://t.me/eltsynn"><svg aria-hidden="true"><use href="#chat"/></svg>Связаться со мной</a>
+      <a href="https://github.com/eltsyn"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+    </nav>
+  </footer>
+</body>
+</html>
